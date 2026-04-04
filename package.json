@@ -1,0 +1,1 @@
+{"name":"csv","version":"1.0.0","description":"CSV parser/serializer from scratch","type":"module","scripts":{"test":"node --test src/**/*.test.js"}}
